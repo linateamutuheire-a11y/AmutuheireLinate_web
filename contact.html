@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact-Mama Linate's Kitchen</title>
+    <title>Contact - Mama Linate's Kitchen</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,44 +16,48 @@
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="menu.html">Menu</a></li>
-                <li><a href="Book.html">Book a Table</a></li>
+                <li><a href="book.html">Book a Table</a></li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
         </nav>
     </header>
+
     <main>
         <h2>Contact Us</h2>
+
         <section class="contact-info">
-        <p><strong>Address:</strong>Plot 12,Nkozi Main Road</p>
-        <p><strong>Phone:</strong> <a href="tel:+256700123456">+256700123456</a></p>
-        <p><strong>Email:</strong> <a href="mailto:linateskitchen@example.com">linateskitchen@example.com</a></p>
-        <p><strong>Hours:</strong>Mon-sat 8am-9pm, sun 10am-6pm</p>
+            <p><strong>Address:</strong> Plot 12, Nkozi Main Road</p>
+            <p><strong>Phone:</strong> <a href="tel:+256700123456">+256 700 123 456</a></p>
+            <p><strong>Email:</strong> <a href="mailto:linate.amutuheire@stud.umu.ac.ug">linate.amutuheire@stud.umu.ac.ug</a></p>
+            <p><strong>Hours:</strong> Mon-Sat 8am-9pm, Sun 10am-6pm</p>
         </section>
+
         <section>
             <h3>Send Us a Message</h3>
-            <!--FormSubmit.co delivers the message to the client's email-no backend needed-->
-            <form action="https://formsubmit.co/linateskitchen@example.com" method="POST">
-                <input type="hidden" name="_subject" value="New Website Message">
+            <!-- Form structure adapted from Web3Forms documentation (https://web3forms.com/) -->
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="70a4c67c-bdf6-4abf-8185-3aacf16460be">
+                <input type="hidden" name="subject" value="New Website Message - Mama Linate's Kitchen">
+                <input type="checkbox" name="botcheck" style="display: none;">
+
                 <label for="cname">Your Name:</label>
                 <input type="text" id="cname" name="name" required>
+
                 <label for="cemail">Your Email:</label>
                 <input type="email" id="cemail" name="email" required>
+
                 <label for="message">Message:</label>
                 <textarea id="message" name="message" rows="5" required></textarea>
-                <button type="submit">Send Message</button>
-                </form>
-                </section>
-                </main>
-                <footer>
-                    <p>&copy; 2026 Mama Linate's Kitchen/Nkozi, Uganda</p>
-                </footer>
-                </body>
-                </html>
 
-                
-            
-        
-    
-    
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mama Linate's Kitchen, Nkozi, Uganda</p>
+        <!-- Replace with your actual details before submission (Project Instruction 7) -->
+        <p>Developed by: [Amutuheire Linate] ([2026-B221-13397])</p>
+    </footer>
 </body>
 </html>
