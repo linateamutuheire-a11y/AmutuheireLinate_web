@@ -1,0 +1,133 @@
+/*=== Mama Linate's Kitchen-Shared Stylesheet ===*/
+/*Colour palette from mood board: deep green, warm orange, cream */
+:root{
+    --green:#1B5E20;
+    --orange:#FF6F00;
+    --cream:#FFF8E1;
+    --dark:#212121;
+}
+
+   *{ box-sizing:border-box; margin:0; padding:0;}
+   body{
+    font-family: verdana, sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+   }
+   /*===== Header & Navigation ===== */
+   header {
+    background: var(--green);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   }
+   .logo-area { display: flex; align-items:center; gap: 0.8rem;}
+   .logo-area img{width: 50px; height: 50px; border-radius: 50%; background: var(--cream);}
+   h1 { font-family: Georgia, serif; font-size: 1.4rem;}
+   nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+   }
+   nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+   }
+   nav a:hover, nav a[aria-current="page"] { background: var(--orange);}
+   /*===== Main Content=====*/
+   main { max-width: 960px; margin: 2rem auto; padding: 0 1rem;}
+   h2 { font-family: Georgia, serif; color: var(--green); margin-bottom: 1rem;}
+   h3 { color: var(--orange); margin: 1.5rem 0 0rem;}
+   section { margin-bottom: 2rem;}
+   /*=====Hero (signature visual: orange border like a plate rin)=====*/
+   .hero {
+    background: linear-gradient(135deg, var(--green), #2E7D32);
+    color: white;
+    padding: 3rem 1.5rem;
+    border-radius: 50% 50% 20px 20px / 30% 30% 20px 20px;
+    text-align: center;
+    border: 6px solid var(--orange);
+   }
+   .hero h2 { color: white; font-size: 1.8rem;}
+   .cta {
+    display: inline-block;
+    margin-top: 1rem;
+    background: var(--orange);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s;
+   }
+   .cta:hover { transform: scale(1.05);}
+   /*=====USP list=====*/
+   .usp ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem;}
+   .usp li{
+    background: white;
+    padding: 0.8rem 1rem;
+    border-left: 5px solid var(--orange);
+    border-radius: 4px;
+   }
+   /*=====Menu items with flexbox=====*/
+   .menu-item {
+    display: flex;
+    gap: 1rem;
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    align-items: center;
+   }
+   .menu-item img { width: 120px; height: 90px; object-fit: cover; border-radius: 6px;}
+   .menu-item h4 { color: var(--green);
+}
+/*=====Forms=====*/
+form { display: flex; flex-direction: column; gap: 0.6rem; max-width: 500px;}
+label { font-weight: bold; color: var(--green);}
+input, textarea, button {
+    padding: 0.7rem;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+input:focus, textarea:focus { border-color: var(--orange); outline: none;}
+button {
+    background: var(--orange);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button:hover { background:#E65100;}
+/*=====Interactive result text=====*/
+#specialResult, #estimateResult {
+    margin-top: 0.8rem;
+    font-weight: bold;
+    color: var(--green);
+}
+/*=====Footer=====*/
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--green);
+    color: white;
+    margin-top: 2rem;
+}
+/*=====Phone-friendly layout=====*/
+@media (max-width: 600px) {
+    header { flex-direction: column; gap: 1rem; text-align: center;}
+    nav ul { justify-content: center; }
+    .menu-item { flex-direction: column; text-align: center; }
+    .hero { padding: 2rem 1rem;}
+}
+
+   

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama linate's kitchen-Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Developer:Amutuheire Linate 2026-B221-13397-->
+    <header>
+        <div class="logo-area">
+            <img src="/images/logo.png" alt="Mama Linate's Kitchen logo showing a cooking pot">
+            <h1>Mama Linate's Kitchen</h1>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="book.html" aria-current="page">Book a Table</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+        <h2>Book a Table in 30 Seconds</h2>
+        <form id="bookingForm" action="https://formsubmit.co/linateskitchen@example.com" method="POST">
+            <input type="hidden" name="subject" value="New TableBooking">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" required>
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" required>
+            <button type="submit">Send Booking Request</button>
+        </form>
+    </Main>
+    <footer>
+        <p>&copy; 2026 Mama Linate's Kitchen/ Nkozi, Uganda</p>
+    </footer>
+    
+</body>
+</html>
